@@ -4,8 +4,6 @@ An interactive command-line application to explore, operate on, and visualize fo
 
 Every operation is followed by a live ASCII visualization of the structure so you can watch it change in real time.
 
-Built as a course project for **CSE220 – Data Structures** at BRAC University.
-
 ---
 
 ## Features
@@ -77,7 +75,7 @@ Inorder  : [20, 30, 40, 50, 60, 70, 80]  ← always sorted for a valid BST
 
 ```bash
 # Clone the repository
-git clone https://github.com/YourGitHubUsername/data-structures-explorer.git
+git https://github.com/tanvirul-islam-rifat/DataVizCLI--Data-Structures-Explorer.git
 cd data-structures-explorer
 
 # Run the application (Python 3 required, no external libraries needed)
@@ -118,5 +116,5 @@ All four data structures are implemented from scratch using `Node` objects and p
 
 **Md. Tanvirul Islam Rifat**
 
-- **GitHub:** [@YourGitHubUsername](https://github.com/YourGitHubUsername)
-- **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com/in/YourLinkedInProfile)
+* **GitHub:** [@tanvirul-islam-rifat](https://github.com/tanvirul-islam-rifat)
+* **LinkedIn:** [Tanvirul Islam Rifat](https://www.linkedin.com/in/tanvirul-islam-rifat)
